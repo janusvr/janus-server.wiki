@@ -9,7 +9,7 @@ Example of Janus VR Presence Server supporting 6 clients and enabling multiplaye
 
 ### The Janus VR Presence Server API
 
-The API that JanusVR uses to communicate with Janus VR Presence Server is described [here](https://github.com/lisa-lionheart/janus-server/blob/master/api.txt).
+The API that JanusVR uses to communicate with Janus VR Presence Server is described [here](https://github.com/janusvr/janus-server/blob/master/API%20Documentation.md).
 
 ### Janus VR Presence Server Features
 
