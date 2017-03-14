@@ -1,5 +1,5 @@
 # Installation
-## Linux
+## Linux (Debian/Ubuntu)
 *Tested on Ubuntu Server 16.04*
 
 ### Requirements
