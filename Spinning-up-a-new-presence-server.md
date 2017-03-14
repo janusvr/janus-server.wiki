@@ -1,5 +1,7 @@
 # Installation
 ## Linux
+Tested on Ubuntu Server 16.04
+
 ### Requirements
 You will need Node.js version 6.x or above. You can find instructions for installing Node.js at this link: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
 
