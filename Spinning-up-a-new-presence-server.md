@@ -5,7 +5,7 @@ You will need Node.js version 6.x or above. You can find instructions for instal
 
 Install git: 
 
-    $ apt-get install git-core -y
+    $ sudo apt-get install git-core -y
 #### Presence Server
 First, clone the source from the git repo:
 
