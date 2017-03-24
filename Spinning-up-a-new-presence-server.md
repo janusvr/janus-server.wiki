@@ -3,7 +3,7 @@
 *Tested on Ubuntu Server 16.04*
 
 ### Requirements
-You will need Node.js version 6.x or above. You can find instructions for installing Node.js at this link: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
+You will need Node.js version 6.x or above. You can find instructions for installing Node.js in Ubuntu or Debian at this link: https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions
 
 Install git: 
 
@@ -48,3 +48,19 @@ You should now be able to run the server:
 Make sure that the following ports are open: 5566, 5567
 
 ## Windows
+*Tested on Windows 10*
+
+### Requirements
+You will need Node.js version 6.x or above. You can the Node.js installer for Windows at this link: https://nodejs.org/en/#download
+
+You will also need Git: https://git-scm.com/download/win
+
+### Install Presence Server
+    C:\> git clone https://github.com/janusvr/janus-server.git
+    C:\> cd janus-server
+    C:\janus-server> npm install
+    C:\janus-server> copy config-example.js config.js
+
+
+
+
