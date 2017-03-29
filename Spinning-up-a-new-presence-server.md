@@ -47,7 +47,7 @@ You should now be able to run the server:
 
 Make sure that the following ports are open: 5566, 5567
 
-## Windows
+## Windows (WIP, not finished)
 *Tested on Windows 10*
 
 ### Requirements
